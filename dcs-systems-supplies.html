@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DCS Systems &amp; Supplies – Desktops and Printers</title>
+<meta name="claude:search" content="Website for DCS Systems & Supplies, a computer hardware supplier selling desktop computers and printers to offices, schools and homes. Visitors browse a filterable product catalogue and send a quote request. Clean teal and cream design, similar to an IT reseller catalogue.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f5f3;--surface:#fff;--ink:#12211e;--muted:#4d5f5a;--line:#cdd8d3;--brand:#0c5a60;--brand-ink:#fff;--hi:#f0c43f;--hi-ink:#12211e;
+--disp:'Bricolage Grotesque','Trebuchet MS',sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1816;--surface:#16252200;--surface:#162522;--ink:#e8f0ed;--muted:#a3b5af;--line:#2b403b;--brand:#5fc4c9;--brand-ink:#0e1816;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1816;--surface:#162522;--ink:#e8f0ed;--muted:#a3b5af;--line:#2b403b;--brand:#5fc4c9;--brand-ink:#0e1816;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 1.25rem}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.logo{font:700 1.25rem/1 var(--disp);text-decoration:none;letter-spacing:-.01em}
+.logo span{background:var(--hi);color:var(--hi-ink);padding:.15em .4em;margin-right:.35em}
+nav a{margin-left:1.25rem;text-decoration:none;font-weight:500;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:2.5rem;align-items:center;padding:3.5rem 0 3rem}
+h1{font:700 clamp(2.2rem,5.5vw,3.8rem)/1.05 var(--disp);letter-spacing:-.025em;margin:0 0 1rem}
+.hero p{font-size:1.1rem;color:var(--muted);max-width:34em;margin:0 0 1.5rem}
+.btn{display:inline-block;background:var(--brand);color:var(--brand-ink);border:0;padding:.8rem 1.4rem;font:500 1rem var(--body);text-decoration:none;cursor:pointer;border-radius:2px}
+.btn:hover{filter:brightness(1.1)}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink);margin-left:.5rem}
+.rig{display:flex;align-items:flex-end;justify-content:center;gap:1.5rem;padding:2rem;background:var(--brand);border-radius:2px}
+.rig svg{width:100%;max-width:150px;height:auto}
+.rig svg *{stroke:var(--brand-ink);stroke-width:3;fill:none;stroke-linejoin:round}
+.rig svg .f{fill:var(--hi);stroke:var(--brand-ink)}
+.bar{background:var(--ink);color:var(--bg)}
+.bar ul{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem 2.5rem;margin:0;padding:1rem 0;font-weight:500}
+h2{font:700 clamp(1.7rem,3.5vw,2.4rem)/1.1 var(--disp);letter-spacing:-.02em;margin:0 0 .5rem}
+section{padding:3.5rem 0}
+.sub{color:var(--muted);margin:0 0 1.5rem;max-width:40em}
+.tabs{display:flex;gap:.5rem;margin-bottom:1.5rem;flex-wrap:wrap}
+.tabs button{font:500 .95rem var(--body);padding:.55rem 1.1rem;background:var(--surface);color:var(--ink);border:1.5px solid var(--line);border-radius:2px;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.25rem}
+.card{background:var(--surface);border:1px solid var(--line);padding:1.25rem;display:flex;flex-direction:column}
+.card .tag{align-self:flex-start;background:var(--hi);color:var(--hi-ink);font-size:.8rem;font-weight:500;padding:.1rem .5rem;margin-bottom:.75rem}
+.card h3{font:700 1.2rem/1.2 var(--disp);margin:0 0 .25rem}
+.card p{margin:0 0 .75rem;color:var(--muted);font-size:.95rem}
+.card dl{margin:0 0 1rem;font-size:.9rem;border-top:1px solid var(--line)}
+.card dl div{display:flex;justify-content:space-between;gap:1rem;padding:.35rem 0;border-bottom:1px solid var(--line)}
+.card dt{color:var(--muted)}.card dd{margin:0;text-align:right}
+.card .btn{margin-top:auto;text-align:center;padding:.6rem}
+.band{background:var(--surface);border-block:1px solid var(--line)}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem}
+.why h3{font:700 1.1rem var(--disp);margin:0 0 .3rem}.why p{margin:0;color:var(--muted)}
+form{display:grid;gap:1rem;max-width:560px}
+label{display:grid;gap:.3rem;font-weight:500}
+input,textarea{font:inherit;padding:.7rem;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:2px;width:100%}
+footer{background:var(--ink);color:var(--bg);padding:2rem 0;font-size:.95rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:2rem}nav a{margin-left:.9rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+ <a class="logo" href="#top"><span>DCS</span>Systems &amp; Supplies</a>
+ <nav aria-label="Main"><a href="#products">Products</a><a href="#why">Why DCS</a><a href="#quote">Get a quote</a></nav>
+</header>
+<div class="hero" id="top">
+ <div>
+  <h1>Desktops and printers for work that can’t stop.</h1>
+  <p>DCS Systems &amp; Supplies equips offices, schools and shops with reliable desktop computers and printers, set up, delivered and supported.</p>
+  <a class="btn" href="#products">Browse products</a><a class="btn alt" href="#quote">Request a quote</a>
+ </div>
+ <div class="rig" aria-hidden="true">
+  <svg viewBox="0 0 120 120"><rect x="10" y="14" width="100" height="64" rx="4"/><rect class="f" x="18" y="22" width="84" height="48"/><path d="M60 78v18M36 106h48"/></svg>
+  <svg viewBox="0 0 120 120"><path d="M34 40V16h52v24"/><rect x="10" y="40" width="100" height="42" rx="5"/><rect class="f" x="30" y="70" width="60" height="36"/><path d="M40 84h40M40 94h28"/></svg>
+ </div>
+</div>
+</div>
+<div class="bar"><div class="wrap"><ul><li>Desktops</li><li>Printers</li><li>Toner and ink supplies</li><li>Installation and warranty support</li></ul></div></div>
+
+<main>
+<section id="products"><div class="wrap">
+ <h2>Our products</h2>
+ <p class="sub">Choose a category, then send us the models you want. We reply with pricing and delivery time.</p>
+ <div class="tabs" role="group" aria-label="Filter products">
+  <button type="button" data-f="all" aria-pressed="true">All</button>
+  <button type="button" data-f="desktop" aria-pressed="false">Desktops</button>
+  <button type="button" data-f="printer" aria-pressed="false">Printers</button>
+ </div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="why" class="band"><div class="wrap">
+ <h2>Why buy from DCS</h2>
+ <p class="sub">Simple things done properly.</p>
+ <div class="why">
+  <div><h3>Right-sized machines</h3><p>We match the specification to the job, so you don’t overpay for power or run short of it.</p></div>
+  <div><h3>Bulk and single orders</h3><p>One printer or fifty desktops, the same careful quote and the same support.</p></div>
+  <div><h3>Installed and supported</h3><p>We deliver, set up and stay reachable when something needs attention.</p></div>
+  <div><h3>Supplies on repeat</h3><p>Toner, ink and spares for what you bought, so you can reorder in one call.</p></div>
+ </div>
+</div></section>
+
+<section id="quote"><div class="wrap">
+ <h2>Get a quote</h2>
+ <p class="sub">Tell us what you need. Products you select above appear in the message.</p>
+ <form id="qf">
+  <label>Your name<input name="n" required autocomplete="name"></label>
+  <label>Phone or email<input name="c" required autocomplete="email"></label>
+  <label>What do you need?<textarea name="m" id="msg" rows="5" required placeholder="e.g. 10 business desktops and 2 laser printers for our office"></textarea></label>
+  <button class="btn" type="submit">Send quote request</button>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div><strong>DCS Systems &amp; Supplies</strong><br>Desktops, printers and supplies.</div><div>Add your address, phone and email here.</div></div></footer>
+
+<script>
+var EMAIL="sales@example.com"; // replace with the DCS sales email
+var P=[
+["desktop","Office Desktop","Everyday work: billing, email, browsing.","Entry","Core i3","8 GB","256 GB SSD"],
+["desktop","Business Desktop","Accounts, admin and multitasking.","Popular","Core i5","16 GB","512 GB SSD"],
+["desktop","Workstation","Design, CAD and heavy software.","Performance","Core i7","32 GB","1 TB SSD"],
+["desktop","All-in-One","Screen and computer in one, tidy at the counter.","Space saver","Core i5, 24\u2033","16 GB","512 GB SSD"],
+["printer","Ink Tank Printer","Print, scan and copy at very low cost per page.","Low running cost","Colour, A4","Ink tank","Wi-Fi"],
+["printer","Mono Laser Printer","Fast black-and-white documents for busy desks.","Office","Mono, A4","Duplex","USB, LAN"],
+["printer","Colour Laser MFP","Sharp colour prints, scans and copies.","Multifunction","Colour, A4","Duplex","LAN, Wi-Fi"],
+["printer","Label and Receipt Printer","Barcodes, invoices and shipping labels.","Retail","Thermal","Roll feed","USB"]
+];
+var L={desktop:["Processor","Memory","Storage"],printer:["Type","Feature","Connects"]};
+var g=document.getElementById("grid");
+P.forEach(function(p){
+ var c=document.createElement("article");c.className="card";c.dataset.k=p[0];
+ var d="";[4,5,6].forEach(function(i,j){d+="<div><dt>"+L[p[0]][j]+"</dt><dd>"+p[i]+"</dd></div>"});
+ c.innerHTML='<span class="tag">'+p[3]+'</span><h3>'+p[1]+'</h3><p>'+p[2]+'</p><dl>'+d+'</dl><button class="btn" type="button">Add to quote</button>';
+ c.querySelector("button").onclick=function(){
+  var m=document.getElementById("msg");m.value+=(m.value&&!/\n$/.test(m.value)?"\n":"")+"1 x "+p[1];
+  document.getElementById("quote").scrollIntoView();m.focus();
+ };
+ g.appendChild(c);
+});
+document.querySelectorAll(".tabs button").forEach(function(b){
+ b.onclick=function(){
+  document.querySelectorAll(".tabs button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+  var f=b.dataset.f;
+  document.querySelectorAll(".card").forEach(function(c){c.hidden=f!=="all"&&c.dataset.k!==f});
+ };
+});
+document.getElementById("qf").onsubmit=function(e){
+ e.preventDefault();var f=e.target;
+ var body="Name: "+f.n.value+"\nContact: "+f.c.value+"\n\n"+f.m.value;
+ location.href="mailto:"+EMAIL+"?subject="+encodeURIComponent("Quote request")+"&body="+encodeURIComponent(body);
+};
+</script>
+</body>
+</html>
